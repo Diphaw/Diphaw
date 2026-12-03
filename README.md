@@ -39,7 +39,7 @@ Building modern web applications and scalable data pipelines.
 
 ### 📈 Activity & Languages
 
-<p align="center">
+<p align="left">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Diphaw&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
 </p>
 
